@@ -36,6 +36,18 @@ hist(cars$Total.Speed,
      ylab = "Frequency")
 
 
+# Correlation Analysis
+
+# Pearson correlation test
+cor.test(cars$HorsePower,
+         cars$Total.Speed,
+         method = "pearson")
+
+# Spearman correlation test
+cor.test(cars$HorsePower,
+         cars$Total.Speed,
+         method = "spearman",
+         exact = FALSE)
 
 
 

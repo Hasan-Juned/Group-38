@@ -30,7 +30,7 @@ hist(cars$HorsePower,
 # Secondly histogram for Total Speed
 
 hist(cars$Maximum.Speed,
-     main = "Total Speed (Maximum Speed)",
+     main = "Maximum Speed",
      xlab = "Maximum speed (km/h)",
      ylab = "Frequency")
 

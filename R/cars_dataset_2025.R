@@ -1,10 +1,8 @@
 # read the csv file first
 cars <- read.csv("Cars_Datasets_2025.csv")
 
-
 # Independent variable is: Horse Power
 # Dependent variable is: Total Speed
-
 
 # in this dataset first we need to clean data specially for our selected variables' column
 
@@ -19,14 +17,12 @@ summary(cars$HorsePower)
 class(cars$Total.Speed)
 summary(cars$Total.Speed)
 
-
 # firstly histogram for Horse Power
 
 hist(cars$HorsePower,
      main = "Car Horsepower",
      xlab = "Horsepower (hp)",
      ylab = "Frequency")
-
 
 # Secondly histogram for Total Speed
 
@@ -35,10 +31,15 @@ hist(cars$Total.Speed,
      xlab = "Maximum speed (km/h)",
      ylab = "Frequency")
 
+# Scatterplot and fitted linear trend line
+plot(cars$HorsePower, cars$Total.Speed,
+     main = "Horsepower and Maximum Speed",
+     xlab = "Horsepower (hp)",
+     ylab = "Maximum speed (km/h)")
 
+abline(lm(cars$Total.Speed ~ cars$HorsePower), col = "red")
 
 # Correlation Analysis
-
 # Pearson correlation test
 cor.test(cars$HorsePower,
          cars$Total.Speed,
@@ -49,13 +50,3 @@ cor.test(cars$HorsePower,
          cars$Total.Speed,
          method = "spearman",
          exact = FALSE)
-#
-
-
-
-
-
-
-
-
-

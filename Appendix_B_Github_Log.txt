@@ -1,0 +1,47 @@
+83bc65b | Hassan | 2026-11-13 | Project setup, R and Figures folder have been created
+0b1cacc | Hassan | 2026-11-13 | .r file has been created
+fdfbc0c | Hassan | 2026-11-13 | our folder created
+9778c40 | Hassan | 2026-11-13 | our demo folder has been deleted
+9cfaab0 | rahhab-dev | 2026-11-20 | DataSet & Word document Uploaded
+5aca814 | Hassan | 2026-11-22 | Dataset has been imported and cleaned Horse Power column data and convert values to numeric
+a8f4129 | Hassan | 2026-11-24 | Variable name status has been corrected for Total Speed
+926c4cc | Hassan | 2026-11-24 | Data cleaned for total speed column. Means "character like km/h" word removed for safety. Only numerical values allowed
+a65881a | Hassan | 2026-11-24 | histogram graph for horse power and total speed have been produced
+fa54dfb | Kopparapu Surya Sai Durgesh | 2026-11-24 | update
+e75850e | Kopparapu Surya Sai Durgesh | 2026-11-24 | Completed introduction part, explained dataset, added research question and hypotheses
+6de0220 | Hassan | 2026-11-26 | Visualisation part has been done. histogram and scatterplot selected and explained
+a359174 | Hassan | 2026-11-26 | docx file modified and moved a new folder named 'report' for better contribution by all
+146d041 | Hassan | 2026-11-26 | report file modified and moved to new folder named 'report' for better contribution to others
+1948231 | HasanJuned | 2026-11-26 | Merge branch 'main' of https://github.com/Hasan-Juned/Group-38
+70f28c6 | Hassan | 2026-11-26 | #
+9e5e9ca | Hassan | 2026-11-26 | removed everthing from report for testing
+f7139f5 | Hassan | 2026-11-26 | Completed introduction part, explained dataset, added research question and hypotheses
+acb8ca3 | Redwan Hossain | 2026-11-30 | Add scatterplot with linear trend line for horsepower vs speed
+74acf36 | Redwan Hossain | 2026-12-01 | Add files via upload
+3520e05 | Hasan Ahmed | 2026-12-01 | Merge pull request #2 from Hasan-Juned/redwanhossain
+68d49dd | rahhab-dev | 2026-12-01 | Add Pearson correlation analysis
+eb9a105 | Hasan Ahmed | 2026-12-01 | Merge branch 'main' into rahhab
+06a400d | Hasan Ahmed | 2026-12-01 | Merge pull request #3 from Hasan-Juned/rahhab
+bbaf05c | https://github.com/GudelliJaswanthReddy/GudelliJaswanthReddy | 2026-12-07 | Added background reserch and relevant references
+00fe4c3 | https://github.com/GudelliJaswanthReddy/GudelliJaswanthReddy | 2026-12-07 | Added background research and relevant references.
+8de3d8b | https://github.com/GudelliJaswanthReddy/GudelliJaswanthReddy | 2026-12-07 | Added background research and relevant references.
+98a0524 | https://github.com/GudelliJaswanthReddy/GudelliJaswanthReddy | 2026-12-07 | Added background research and relevant references.
+279eaa4 | rahhab-dev | 2026-12-07 | Project evaluation and conclusions to report has been done.
+fa8f8a8 | HasanJuned | 2026-12-10 | Move scatter_trendline.R to R folder
+65b6935 | Hasan Ahmed | 2026-12-10 | Rename cars_dataset_2025.R to cars_dataset_20255.R
+ab6d105 | Hasan Ahmed | 2026-12-10 | Updated code cars_dataset_2025.R
+556b6f7 | Hasan Ahmed | 2026-12-10 | Rename cars_dataset_20255.R to cars_dataset_2025.R
+1724b30 | Hasan Ahmed | 2026-12-10 | Merge branch 'main' into redwanhossain
+328743f | Hasan Ahmed | 2026-12-10 | Merge pull request #5 from Hasan-Juned/redwanhossain
+cb41edb | Hasan Ahmed | 2026-12-10 | Create final_file_cars_dataset_2025.R
+d91e399 | Hasan Ahmed | 2026-12-10 | Rename cars_dataset_2025_chngs.R to demo_cars_dataset_2025_chngs.R
+1ac1e77 | Hasan Ahmed | 2026-12-10 | Rename cars_dataset_2025.R to demo2_cars_dataset_2025.R
+2203f05 | Hassan | 2026-12-10 | column name renamed from total speed to maximum speed
+ac65c2a | Hassan | 2026-12-10 | rechecked report
+0f4d15d | Hassan | 2026-12-10 | rechecked
+a9203f0 | Hassan | 2026-12-10 | histogram, scatterplot figures has been added
+97a1a28 | rahhab-dev | 2026-12-10 | Rechecked and finalized my part
+ca6409c | Kopparapu | 2026-12-11 | Completed introduction part, explained dataset, added research question and hypotheses
+fef33aa | redwanhossain859-collab | 2026-12-11 | rechecked and finalised my report
+89241aa | Hassan | 2026-12-11 | all files has been organised
+1e60baa | Hassan | 2026-12-11 | final report has been added which is contributed by all team members
